@@ -1,0 +1,15 @@
+{
+  "name": "babel-trailing-closure-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "babel src --out-dir dist --plugins ./plugins/babel-plugin-trailing-closure.js"
+  },
+  "dependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/cli": "^7.26.0",
+    "@babel/parser": "^7.26.0",
+    "@babel/types": "^7.26.0",
+    "@babel/traverse": "^7.26.0"
+  }
+}

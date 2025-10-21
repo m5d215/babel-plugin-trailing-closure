@@ -1,0 +1,3 @@
+measureTime`{
+  console.log("Hello")
+}`
